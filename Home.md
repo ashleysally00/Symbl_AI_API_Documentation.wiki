@@ -12,15 +12,22 @@ Conversation Intelligence uses AI to process and transcribe conversations across
 
 ## What is Conversation Intelligence as a Service?
 
-## How to Connect to the Symbl AI API
+## How to Connect to the Symbl.ai API
 
-To connect to the Symbl AI API, you need to connect to https://platform.symbl.ai/ base URL. You also need to create an account at platform.symbl.ai
+Connect to the https://platform.symbl.ai/ base URL to create an account
 
 ## How to Authenticate to the Symbl AI API
 
-1. Log into your Symbl AI account.
-2. Click on your app id and app secret to copy them.
-3. Use your app id and app secret to generate your auth token. You will need your auth token to make any API calls. 
+1. Log into your account 
+3. Retrieve your app id and app secret from the Symbl.ai platform at https://platform.symbl.ai/#/home.
+
+Next, you will next need to generate a a JSON web token (JWT):
+
+1. Set type to application 
+2. Paste your app id and app secret into the boxes
+   
+You need to include your JWT in each request you make. Your JWT token will expire after 24 hours. 
+
 
 ## Endpoints for this operation:
 ## Functionality
