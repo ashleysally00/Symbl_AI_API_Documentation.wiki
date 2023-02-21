@@ -24,6 +24,8 @@ To connect to the Symbl AI API, you need to connect to https://platform.symbl.a
 
 ## Endpoints for this operation:
 
+## Transcribe an Audio Conversation with AI
+
 ``POST {{base_url}}/v1/process/audio``
 
 Select body, and then select file. Upload an MP3 to transcribe. 
