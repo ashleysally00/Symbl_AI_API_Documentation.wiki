@@ -4,7 +4,7 @@ This is part of Ashley's technical writing portfolio. Ashley is not affiliated w
 
 ## Introduction 
 
-Simbl.ai API offers conversation intelligence as a Service to businesses. 
+The Simbl.ai API offers conversation intelligence as a Service to businesses. 
 
 ### What is Conversation Intelligence?
 
