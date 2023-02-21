@@ -21,7 +21,7 @@ Connect to the https://platform.symbl.ai/ base URL to create an account.
 
 Next, you will next need to generate a a JSON web token (JWT):
 
-1. Set type to application 
+1. Set **type** to application 
 2. Paste your app id and app secret into the boxes
    
 You need to include your JWT in each request you make. Your JWT token will expire after 24 hours. 
