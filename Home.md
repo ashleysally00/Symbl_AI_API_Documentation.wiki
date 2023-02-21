@@ -22,7 +22,20 @@ To connect to the Symbl AI API, you need to connect to https://platform.symbl.a
 2. Click on your app id and app secret to copy them.
 3. Use your app id and app secret to generate your auth token. You will need your auth token to make any API calls. 
 
-## Requests
+## Endpoints for this operation:
+
+``POST {{base_url}}/v1/process/audio``
+
+Select body, and then select file. Upload an MP3 to transcribe. 
+
+Response:
+
+```
+{
+    "conversationId": "5123658961387520",
+    "jobId": "424636ca-d1a3-4687-8fb8-4f7659f2debc"
+}
+```
 
 ## Functionality
 
