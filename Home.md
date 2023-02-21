@@ -36,7 +36,7 @@ As a developer using the Symbl.ai API, you can:
 
 ``POST {{base_url}}/v1/process/audio``
 
-Select body, and then select file. Upload an MP3 to transcribe. 
+Select body, and then select file. Upload an MP3 file to transcribe. 
 
 Response:
 
@@ -116,6 +116,4 @@ response:
 
 
 
-## Functionality
 
-What can you do using the Symbl AI API?
