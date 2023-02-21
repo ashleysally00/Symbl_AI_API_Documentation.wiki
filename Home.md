@@ -1,4 +1,4 @@
-This is part of Ashley's technical writing portfolio. Ashley is not affiliated with symbl.ai.
+This is part of Ashley's technical writing portfolio. Ashley is not affiliated with Symbl.ai.
 
 # Sample Simbl.ai API Documentation 
 
