@@ -1,10 +1,10 @@
 This is part of Ashley's technical writing portfolio. Ashley is not affiliated with symbl.ai.
 
-# Sample Simbl AI API Documentation 
+# Sample Simbl.ai API Documentation 
 
 ## Introduction 
 
-Simbl AI API offers conversation intelligence as a Service to businesses. 
+Simbl.ai API offers conversation intelligence as a Service to businesses. 
 
 ### What is Conversation Intelligence?
 
@@ -16,7 +16,7 @@ Conversation Intelligence uses AI to process and transcribe conversations across
 
 Connect to the https://platform.symbl.ai/ base URL to create an account
 
-## How to Authenticate to the Symbl AI API
+## How to Authenticate to the Symbl.ai API
 
 1. Log into your account 
 3. Retrieve your app id and app secret from the Symbl.ai platform at https://platform.symbl.ai/#/home.
