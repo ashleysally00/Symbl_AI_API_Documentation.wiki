@@ -14,7 +14,7 @@ Conversation Intelligence uses AI to process and transcribe conversations across
 
 ## How to Connect to the Symbl.ai API
 
-Connect to the https://platform.symbl.ai/ base URL to create an account
+Connect to the https://platform.symbl.ai/ base URL to create an account.
 
 ## How to Authenticate to the Symbl.ai API
 
