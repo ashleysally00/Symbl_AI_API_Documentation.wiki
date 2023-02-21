@@ -10,8 +10,6 @@ The Simbl.ai API offers conversation intelligence as a Service to businesses.
 
 Conversation Intelligence uses AI to process and transcribe conversations across channels in real-time or asynchronously. It leverages data  from conversations to improve performance in sales. 
 
-## What is Conversation Intelligence as a Service?
-
 ## How to Connect to the Symbl.ai API
 
 Connect to the https://platform.symbl.ai/ base URL to create an account.
