@@ -181,4 +181,20 @@ Response:
     ]
 }
 ```
+## Responses 
 
+The Symbl.ai API uses HTTP response status codes. 
+
+| HTTP Status Codes | |
+ --- | ---
+| 200 - OK | Everything worked as expected. |
+| 400 - Bad Request | The request was unacceptable, often due to missing a required parameter |
+| 401 - Unauthorized | No valid API key provided |
+
+| Async Text API - POST | |
+ --- | ---
+| 429 | Too many requests.|
+> **_NOTE:_**  The Symbl.ai API has a limit on the maximum number of concurrent jobs per account. If you are looking to scale, contact [support@symbl.ai](mailto:support@symbl.ai).
+
+
+## Link to SwaggerUI
