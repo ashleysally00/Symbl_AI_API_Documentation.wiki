@@ -118,7 +118,47 @@ response:
 
 
 ```
+## Get Conversation Analytics
 
+``GET {{base_url}}/v1/conversations/{{conversation_id}}/analytics``
 
-
+Response:
+```
+{
+    "metrics": [
+        {
+            "type": "total_silence",
+            "percent": 10.465,
+            "seconds": 3.144
+        },
+        {
+            "type": "total_talk_time",
+            "percent": 89.535,
+            "seconds": 26.9
+        },
+        {
+            "type": "total_overlap",
+            "percent": 0,
+            "seconds": 0
+        }
+    ],
+    "members": [
+        {
+            "name": "unknown_speaker",
+            "pace": {
+                "wpm": 113
+            },
+            "talkTime": {
+                "percentage": 100,
+                "seconds": 26.9
+            },
+            "listenTime": {
+                "percentage": 0,
+                "seconds": 0
+            },
+            "overlap": {}
+        }
+    ]
+}
+```
 
