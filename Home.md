@@ -26,7 +26,7 @@ If you are using Curl:
 1. Set **type** to application 
 2. Paste your app_id and app_secret into the boxes
    
-You need to include your JWT in each request you make. Your JWT token will expire after 24 hours. 
+You will need to include your JWT in each request you make. Your JWT token will expire after 24 hours. 
 
 If you are using Postman, you will need to generate a token like this :
 
