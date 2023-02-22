@@ -30,9 +30,9 @@ You will need to include your JWT in each request you make. Your JWT token will 
 
 If you are using Postman, you will need to generate a token like this :
 
-1. In the sidebar, select *Collections* > *Symbl API* > *Authentication* > *Generate Token*
-2. In the upper right hand corner, switch *NO Environment* to *Symbl API environment*
-4. Hit the *body* tab
+1. In the sidebar, select **Collections** > **Symbl API** > **Authentication** > **Generate Token**
+2. In the upper right hand corner, switch **No Environment** to **Symbl API environment**
+4. Hit the **body** tab
 5. In the bottom of the workspace, you should see Javascript that looks like this: 
 appId": "{{app_id}}",
 "appSecret": "{{app_secret}}"
