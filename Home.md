@@ -42,7 +42,6 @@ If you are using Postman, you will need to generate a token like this :
 
 > **_NOTE:_**  This access token will be saved as a variable inside your fork and will be used each time you send a request 
 
-## Endpoints for this operation:
 ## Functionality
 
 What can you do with the Symbl.ai API?
@@ -54,9 +53,13 @@ As a developer using the Symbl.ai API, you can:
 
 ## Submit and Transcribe an Audio Conversation with AI
 
-``POST {{base_url}}/v1/process/audio``
+1. Select **body** 
+2. select **file** 
+3. Upload the MP3 audio file you want to transcribe. 
 
-Select body, and then select file. Upload an MP3 file to transcribe. 
+Endpoints for this operation:
+
+``POST {{base_url}}/v1/process/audio``
 
 Response:
 
@@ -134,6 +137,8 @@ response:
 
 ```
 ## Get Conversation Analytics
+
+Endpoints for this operation:
 
 ``GET {{base_url}}/v1/conversations/{{conversation_id}}/analytics``
 
