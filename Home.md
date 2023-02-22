@@ -17,15 +17,28 @@ Connect to the https://platform.symbl.ai/ base URL to create an account.
 ## How to Authenticate to the Symbl.ai API
 
 1. Log into your account 
-3. Retrieve your app id and app secret from the Symbl.ai platform at https://platform.symbl.ai/#/home.
+3. Retrieve your app_id and app_secret from the Symbl.ai platform at https://platform.symbl.ai/#/home.
 
-Next, you will next need to generate a a JSON web token (JWT):
+### You will then need to generate a JSON web token (JWT):
+
+If you are using Curl:
 
 1. Set **type** to application 
 2. Paste your app id and app secret into the boxes
    
 You need to include your JWT in each request you make. Your JWT token will expire after 24 hours. 
 
+If you are using Postman, you will need to generate a token like this :
+
+1. In the sidebar, select *Collections* > *Symbl API* > *Authentication* > *Generate Token*
+2. In the upper right hand corner, switch *NO Environment* to *Symbl API environment*
+4. Hit the *body* tab
+5. In the bottom of the workspace, you should see Javascript that looks like this: 
+appId": "{{app_id}}",
+"appSecret": "{{app_secret}}"
+6. Hit *Send*, and your response should show an access token.
+
+> **_NOTE:_**  This access token will be saved as a variable inside your fork and will be used each time you send a request 
 
 ## Endpoints for this operation:
 ## Functionality
