@@ -197,4 +197,3 @@ The Symbl.ai API uses HTTP response status codes.
 > **_NOTE:_**  The Symbl.ai API has a limit on the maximum number of concurrent jobs per account. If you are looking to scale, contact [support@symbl.ai](mailto:support@symbl.ai).
 
 
-## Link to SwaggerUI
