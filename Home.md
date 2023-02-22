@@ -24,7 +24,7 @@ Connect to the https://platform.symbl.ai/ base URL to create an account.
 If you are using Curl:
 
 1. Set **type** to application 
-2. Paste your app_id and app_secret into the boxes
+2. Paste your app_id and app_secret into the code
    
 You will need to include your JWT in each request you make. Your JWT token will expire after 24 hours. 
 
