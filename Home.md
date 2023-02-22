@@ -181,6 +181,23 @@ Response:
     ]
 }
 ```
+## Transcript 
+
+Endpoints for this operation: 
+
+``POST {{base_url}}/v1/conversations/{{conversation_id}}/transcript``
+
+Response: 
+
+```
+{
+    "transcript": {
+        "payload": "Amigo is a word that can mean so many things and I know that I know tomorrow that whatever the day may bring will be okay. Friend is a word that me can be said, so many ways. And I know that I know really know that tomorrow will be okay.",
+        "contentType": "text/markdown"
+    }
+}
+
+```
 ## Responses 
 
 The Symbl.ai API uses HTTP response status codes. 
