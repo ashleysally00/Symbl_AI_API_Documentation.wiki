@@ -34,9 +34,11 @@ If you are using Postman, you will need to generate a token like this :
 2. In the upper right hand corner, switch **No Environment** to **Symbl API environment**
 4. Hit the **body** tab
 5. In the bottom of the workspace, you should see Javascript that looks like this: 
-appId": "{{app_id}}",
+```
+"appId": "{{app_id}}",
 "appSecret": "{{app_secret}}"
-6. Hit *Send*, and your response should show an access token.
+```
+6. Hit **Send**, and your response should show an access token.
 
 > **_NOTE:_**  This access token will be saved as a variable inside your fork and will be used each time you send a request 
 
