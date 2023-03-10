@@ -1,5 +1,6 @@
-[Stripe API Documentation](https://github.com/ashleysally00/Stripe_API_Documentation.wiki.git)
 
-[Quick Start Guide to Page Numbers in InDesign](https://github.com/ashleysally00/IndesignPageNumbers.wiki)
+[Quick Start Guide to InDesign Page Numbers](https://github.com/ashleysally00/IndesignPageNumbers/wiki)
 
-[Login Process Flowchart](https://github.com/ashleysally00/Login_Process_Flowchart.wiki.git)
+[Login Process Flowchart](https://github.com/ashleysally00/Login_Process_Flowchart/wiki)
+
+[Login Process Flowchart](https://github.com/ashleysally00/Login_Process_Flowchart/wiki)
